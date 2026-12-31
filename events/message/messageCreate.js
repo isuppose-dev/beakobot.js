@@ -59,7 +59,7 @@ module.exports = {
 			// custom embeds when websites suck
 			const twitterRegex = /https?:\/\/(x|twitter)\.com\/[^/]+\/status\/(\d+)/;
 			const twitterMatch = message.content.match(twitterRegex);
-			const FxEmbedUrl = 'https://cunnyx.com';
+			const FxEmbedUrl = 'https://fixupx.com';
 			const FxAPIurl = 'https://api.fxtwitter.com';
 			const iFunnyRegex = /https?:\/\/(?:www\.)?ifunny\.co\/(meme|gif|picture|video)\/([a-zA-Z0-9]+)/i;
 			const iFunnyMatch = message.content.match(iFunnyRegex);

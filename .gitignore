@@ -3,3 +3,4 @@ resources
 logs
 database.sqlite
 .env
+.venv.txt/
